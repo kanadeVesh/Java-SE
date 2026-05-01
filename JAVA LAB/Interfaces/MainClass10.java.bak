@@ -1,0 +1,25 @@
+class MainClass10 
+{
+	public static void main(String[] args) 
+	{
+		Gpay gpay=new Gpay();
+		gpay.scanQR();
+		gpay.makePayment();
+	}
+}
+
+interface Payment
+{
+	void makePayment();
+}
+
+interface UpiPayment extends Payment
+{
+	void scanQR();
+}
+
+class Gpay implements UpiPayment
+{
+	public void makePayment(){}
+	public void scanQR(){}
+}
